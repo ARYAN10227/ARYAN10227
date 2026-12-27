@@ -5,19 +5,7 @@
   <img src="assets/card-light.svg" alt="Aryan Raj, backend and data engineer. I build APIs and event pipelines in Python, TypeScript and Node.js. Final year at BIT Mesra, India. Open to backend and data roles from June 2027. My event pipeline, ClickPipe, held 20,083 events per second with 397 ms p99 latency and lost 0 of 300,000 events in a crash test." width="100%">
 </picture>
 
-<br>
-
-<p align="center">
-  <a href="https://aryanraj12.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio" width="180"></picture></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aryanrajx/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" width="180"></picture></a>
-  &nbsp;
-  <a href="https://aryanraj12.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-dark.svg"><img src="assets/link-cv-light.svg" alt="CV" width="180"></picture></a>
-  &nbsp;
-  <a href="mailto:aryanrajpersonal12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email" width="180"></picture></a>
-</p>
-
-<br>
+<p align="center"><a href="https://aryanraj12.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio" width="150"></picture></a><a href="https://www.linkedin.com/in/aryanrajx/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" width="150"></picture></a><a href="https://aryanraj12.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-dark.svg"><img src="assets/link-cv-light.svg" alt="CV" width="150"></picture></a><a href="mailto:aryanrajpersonal12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email" width="150"></picture></a></p>
 
 ## Things I've built
 
@@ -48,5 +36,3 @@ Tells night bus dispatchers which road will fog over, and when it's safe to leav
 **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/6218)** &nbsp; Telegram, Discord and Slack messages arrive intact.
 
 [More in review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3AARYAN10227+-user%3AARYAN10227&type=pullrequests)
-
-<br>
