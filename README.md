@@ -1,7 +1,4 @@
-<a href="https://aryanraj12.vercel.app"><picture>
-  <source media="(max-width: 600px)" srcset="assets/v5/card-phone.svg">
-  <img src="assets/v5/card.svg" alt="Aryan Raj. I build backends, then try to break them. Python, TypeScript, Node.js and SQL. Final year at BIT Mesra, India. Open to backend and data roles from June 2027. In the animation a small creature eats coloured dots, gets knocked out by kill -9, wakes up and catches up. Nothing is lost." width="100%">
-</picture></a>
+<p align="center"><a href="https://aryanraj12.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/v5/card-phone.svg"><img src="assets/v5/card.svg" alt="Aryan Raj. I build backends, then try to break them. Python, TypeScript, Node.js and SQL. Final year at BIT Mesra, India. Open to backend and data roles from June 2027. In the animation a small creature eats coloured dots, gets knocked out by kill -9, wakes up and catches up. Nothing is lost." width="100%"></picture></a></p>
 
 <p align="center"><sub>It is awake on my portfolio. <a href="https://aryanraj12.vercel.app">Go and feed it</a></sub></p>
 
