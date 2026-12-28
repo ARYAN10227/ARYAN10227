@@ -23,8 +23,10 @@
 
 **[ListenBrainz](https://github.com/metabrainz/listenbrainz-server/pull/4207)** &nbsp; Long notes no longer break profile pages.
 
-**[Phoenix](https://github.com/HSF/phoenix/pull/1282)** &nbsp; First unit tests for a particle-physics data loader.
+**[Phoenix](https://github.com/HSF/phoenix/pull/1282)** &nbsp; First unit tests for a particle-physics data loader, and a [view shortcut that now survives save and share](https://github.com/HSF/phoenix/pull/1284).
 
 **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/6218)** &nbsp; Telegram, Discord and Slack messages arrive intact.
+
+**[RISC-V ISA Explorer](https://github.com/riscv/riscv-isa-explorer/pull/893)** &nbsp; Comparison links keep working after an extension is renamed.
 
 [More in review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3AARYAN10227+-user%3AARYAN10227&type=pullrequests)
